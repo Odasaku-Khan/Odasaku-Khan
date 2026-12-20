@@ -1,28 +1,26 @@
-- 👋 Hi, I’m @Odasaku-Khan.
-- 👀 I’m interested in gaming and gamedev, iOS development, fullstack.
-- ⚡ Fun fact: I'm Fan of anime, manga, books, movies and traveling.
-- 🌱 I’m currently learning everything 🤣
-- Goal get second degree in Europe or Canada in 2027-28;
-- I can speak Kazakh, Turkish, Russian, and English, am learning Japanese, and want to learn French.
----
+# Hi, I’m Ablaikhan 👋
 
-### 🧰 Languages and Tools
-<img align="left" alt="Java" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"/>
-<img align="left" alt="Git" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
-<img align="left" alt="Unix" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/unix/unix-original.svg" />
-<img align="left" alt="HTML" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain.svg" />
-<img align="left" alt="CSS" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain.svg" />
-<img align="left" alt="JavaScript" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" />
-<img align="left" alt="Python" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-plain.svg" />
-<img align="left" alt="C++" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" />
-<img align="left" alt="GitHub" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"  />
-<img align="left" alt="Swift" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swift/swift-original.svg" />
-<img align="left" alt="PHP" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" />
-<img align="left" alt="PostgreSql" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original-wordmark.svg" />
- <br/>
+**iOS development · Linux & DevOps**  
+Almaty, Kazakhstan · [LinkedIn](https://www.linkedin.com/in/khan-nussipakhyn-103923307/) · [Telegram](https://t.me/SwordmanOfAragato)
 
----
-### Connect with me:
-[![Telegram](https://img.icons8.com/ios-filled/50/telegram.png)](https://t.me/SwordmanOfAragato)
-&nbsp;&nbsp;
+I build native apps in Swift and automate Linux infrastructure. I study Information Systems at KBTU, where I also help teach Operating System Security. During practical sessions, I review students’ labs and help them work through problems at the terminal.
 
+## What I’m building
+
+### [ShellForge](https://github.com/Odasaku-Khan/shellforge) · macOS & Linux
+
+My diploma project brings Linux practice into a native Mac app. I’m building it so students can read an assignment, run commands in their own Ubuntu environment, and inspect the files they’ve changed without leaving the app.
+
+**SwiftUI · Django · Ubuntu**
+
+### MangaShelf · iOS
+
+I built a manga reader that lets me browse titles, save them to a library, and pick up where I left off. I used the MangaDex API for the catalog and Firebase Authentication for sign-in.
+
+**Swift · UIKit · MangaDex API · Firebase**
+
+## Infrastructure work
+
+For my DevOps coursework, I used Vagrant and Ansible to provision a multi-node Kubernetes cluster. I deployed applications from Git with Argo CD and used Prometheus, Grafana, and Loki to monitor the cluster and investigate issues.
+
+I’m looking for **iOS or DevOps internships**. [Get in touch on LinkedIn](https://www.linkedin.com/in/khan-nussipakhyn-103923307/).
