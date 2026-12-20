@@ -1,26 +1,22 @@
-# Hi, I’m Ablaikhan 👋
+![Ablaikhan Nussipakhyn — iOS Development and Linux DevOps. An orange tabby types beside a terminal on a rainy night.](./assets/odasaku-midnight.gif)
 
-**iOS development · Linux & DevOps**  
-Almaty, Kazakhstan · [LinkedIn](https://www.linkedin.com/in/khan-nussipakhyn-103923307/) · [Telegram](https://t.me/SwordmanOfAragato)
+## `~/about`
 
-I build native apps in Swift and automate Linux infrastructure. I study Information Systems at KBTU, where I also help teach Operating System Security. During practical sessions, I review students’ labs and help them work through problems at the terminal.
+I build native apps in Swift and automate Linux infrastructure. I study Information Systems at **Kazakh-British Technical University**, where I also work as a **Teaching Assistant for Operating System Security**. I review lab assignments and help students troubleshoot Linux systems during practical sessions.
 
-## What I’m building
+I’m currently building [**ShellForge**](https://github.com/Odasaku-Khan/shellforge), a macOS app where students can read a lab assignment, run commands in their own Ubuntu environment, and inspect the files they’ve changed.
 
-### [ShellForge](https://github.com/Odasaku-Khan/shellforge) · macOS & Linux
+## `~/stack`
 
-My diploma project brings Linux practice into a native Mac app. I’m building it so students can read an assignment, run commands in their own Ubuntu environment, and inspect the files they’ve changed without leaving the app.
+| Domain | Technologies |
+| --- | --- |
+| Apple development | Swift · SwiftUI · UIKit · Xcode |
+| Linux & infrastructure | Linux · Ansible · Vagrant |
+| Containers & orchestration | Docker · Podman · Kubernetes |
+| GitOps & monitoring | Argo CD · Prometheus · Grafana · Loki |
+| Backend & data | Python · Django · PostgreSQL · Apache Airflow |
+| Mobile services | Firebase Authentication |
 
-**SwiftUI · Django · Ubuntu**
+## `~/connect`
 
-### MangaShelf · iOS
-
-I built a manga reader that lets me browse titles, save them to a library, and pick up where I left off. I used the MangaDex API for the catalog and Firebase Authentication for sign-in.
-
-**Swift · UIKit · MangaDex API · Firebase**
-
-## Infrastructure work
-
-For my DevOps coursework, I used Vagrant and Ansible to provision a multi-node Kubernetes cluster. I deployed applications from Git with Argo CD and used Prometheus, Grafana, and Loki to monitor the cluster and investigate issues.
-
-I’m looking for **iOS or DevOps internships**. [Get in touch on LinkedIn](https://www.linkedin.com/in/khan-nussipakhyn-103923307/).
+[LinkedIn](https://www.linkedin.com/in/khan-nussipakhyn-103923307/) · [Telegram](https://t.me/SwordmanOfAragato)
